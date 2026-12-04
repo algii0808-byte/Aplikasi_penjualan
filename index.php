@@ -131,7 +131,7 @@ $page = isset($_GET['page']) ? $_GET['page'] : 'dashboard';
 if ($page == 'dashboard') {
     include 'dashboard.php';
 } else {
-    $file = "modul/" . $page . ".php";
+    $file = "modul/" . $page . "/index.php";
 
     if (file_exists($file)) {
         include $file;
